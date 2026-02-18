@@ -1,5 +1,6 @@
 let clouds = [];
 let cloudsMoving = true;
+// This is a harmless comment!
 
 function setup() {
   createCanvas(800, 500);
